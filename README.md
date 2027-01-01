@@ -27,6 +27,7 @@ I started out writing REST APIs, so I can read the application code as well as t
 
 ## Certifications
 
+- AWS Certified Solutions Architect - Associate
 - AWS Certified Cloud Practitioner
 - Microsoft Certified: Azure Fundamentals
 
